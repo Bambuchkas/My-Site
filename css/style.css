@@ -11,9 +11,21 @@ body {
     max-width: 945px;
     margin: auto;
 }
+.section {
+    padding-top: 64px;
+    padding-bottom: 92px;
+}
+.section-title {
+    margin: 0;
+    margin-bottom: 84px;
+    font-weight: bold;
+    font-size: 36px;
+    line-height: 42px;
+}
 .hero {
     padding-top: 50px;
     background: linear-gradient(0deg, #000000 0,01%, rgba(0, 0, 0, 0) 95.44%);
+    padding-bottom: 155px;
 }
 .hero-header {
     display: flex;
@@ -69,4 +81,10 @@ font-weight: bold;
     background-repeat: no-repeat;
     background-position: top -60px left -150px;
     border: 8px solid #fff; 
+}
+.features {
+    background-color:#000000;
+}
+.features-block {
+    display: flex;
 }
